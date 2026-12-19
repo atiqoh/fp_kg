@@ -1,0 +1,11 @@
+# data mentah: terlalu besar untuk GitHub
+data/raw/
+
+# environment dan cache Python
+.venv/
+__pycache__/
+*.pyc
+
+# file sistem dan rahasia
+.DS_Store
+.env
