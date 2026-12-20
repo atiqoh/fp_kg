@@ -1,0 +1,13 @@
+{
+  "load_seconds": 12.07,
+  "index_seconds": 0.93,
+  "llm_tokens": 0,
+  "counts": {
+    "entities": 16960,
+    "concepts": 794,
+    "values": 113894,
+    "relations": 217950,
+    "attributes": 174539,
+    "instances": 17325
+  }
+}

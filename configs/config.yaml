@@ -1,0 +1,5 @@
+kb_path: data/raw/kqapro/kb.json
+neo4j:
+  uri: bolt://localhost:7687
+  user: neo4j
+  batch_size: 5000
