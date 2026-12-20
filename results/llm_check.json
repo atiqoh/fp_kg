@@ -1,0 +1,58 @@
+{
+  "checked_at": "2026-12-20T23:59:11.312348+07:00",
+  "generator": {
+    "parameters_sent": {
+      "model": "qwen/qwen3.8-27b",
+      "temperature": 0,
+      "reasoning_effort": "none",
+      "max_completion_tokens": 256
+    },
+    "answer": "Tokyo",
+    "model_returned": "qwen/qwen3.8-27b",
+    "reasoning_tokens_reported": null,
+    "reasoning_text_found": false,
+    "usage": {
+      "completion_tokens": 3,
+      "prompt_tokens": 25,
+      "total_tokens": 28,
+      "completion_time": 0.005939376,
+      "completion_tokens_details": null,
+      "prompt_time": 0.001561835,
+      "prompt_tokens_details": null,
+      "queue_time": 0.052367717,
+      "total_time": 0.007501211
+    },
+    "model_matches": true,
+    "parameters_accepted": true
+  },
+  "judge": {
+    "parameters_sent": {
+      "model": "gemini-3.1-flash-lite",
+      "temperature": 0
+    },
+    "answer": "Tokyo",
+    "model_returned": "gemini-3.1-flash-lite",
+    "reasoning_tokens_reported": null,
+    "usage": {
+      "candidates_token_count": 1,
+      "prompt_token_count": 14,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 14
+        }
+      ],
+      "total_token_count": 15,
+      "service_tier": "standard"
+    },
+    "model_matches": true,
+    "parameters_accepted": true
+  },
+  "checks": {
+    "generator: parameter diterima": true,
+    "generator: nama model cocok": true,
+    "generator: tanpa penalaran": true,
+    "judge: parameter diterima": true,
+    "judge: nama model cocok": true
+  }
+}
