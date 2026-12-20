@@ -1,0 +1,945 @@
+{
+  "seed": 43,
+  "per_type": 10,
+  "summary": {
+    "1-hop": {
+      "soal_dengan_find": 10,
+      "semua_entitas_ditemukan_persen": 100.0,
+      "rata_kandidat": 1.0,
+      "rata_terpilih": 1.0,
+      "soal_tanpa_find": 0,
+      "tanpa_find_petunjuk_ditemukan_persen": null,
+      "tanpa_find_rata_kandidat": null
+    },
+    "2-hop": {
+      "soal_dengan_find": 10,
+      "semua_entitas_ditemukan_persen": 80.0,
+      "rata_kandidat": 1.2,
+      "rata_terpilih": 1.1,
+      "soal_tanpa_find": 0,
+      "tanpa_find_petunjuk_ditemukan_persen": null,
+      "tanpa_find_rata_kandidat": null
+    },
+    "3-hop+": {
+      "soal_dengan_find": 10,
+      "semua_entitas_ditemukan_persen": 90.0,
+      "rata_kandidat": 4.8,
+      "rata_terpilih": 3.1,
+      "soal_tanpa_find": 0,
+      "tanpa_find_petunjuk_ditemukan_persen": null,
+      "tanpa_find_rata_kandidat": null
+    },
+    "perbandingan": {
+      "soal_dengan_find": 10,
+      "semua_entitas_ditemukan_persen": 100.0,
+      "rata_kandidat": 5.5,
+      "rata_terpilih": 2.5,
+      "soal_tanpa_find": 0,
+      "tanpa_find_petunjuk_ditemukan_persen": null,
+      "tanpa_find_rata_kandidat": null
+    },
+    "agregasi": {
+      "soal_dengan_find": 6,
+      "semua_entitas_ditemukan_persen": 100.0,
+      "rata_kandidat": 2.0,
+      "rata_terpilih": 1.67,
+      "soal_tanpa_find": 4,
+      "tanpa_find_petunjuk_ditemukan_persen": 75.0,
+      "tanpa_find_rata_kandidat": 1.5
+    },
+    "kendala": {
+      "soal_dengan_find": 7,
+      "semua_entitas_ditemukan_persen": 100.0,
+      "rata_kandidat": 2.14,
+      "rata_terpilih": 1.57,
+      "soal_tanpa_find": 3,
+      "tanpa_find_petunjuk_ditemukan_persen": 100.0,
+      "tanpa_find_rata_kandidat": 0.33
+    },
+    "semua": {
+      "soal_dengan_find": 53,
+      "semua_entitas_ditemukan_persen": 94.3,
+      "rata_kandidat": 2.87,
+      "rata_terpilih": 1.85,
+      "soal_tanpa_find": 7,
+      "tanpa_find_petunjuk_ditemukan_persen": 85.7,
+      "tanpa_find_rata_kandidat": 1.0
+    }
+  },
+  "rows": [
+    {
+      "id": "train-7730",
+      "type": "1-hop",
+      "question": "Canada borders which country?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Canada (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-52122",
+      "type": "1-hop",
+      "question": "What color is the official color of Montpellier Hérault Sport Club?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Montpellier Herault Sport Club (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-26356",
+      "type": "1-hop",
+      "question": "What is the area of St. Charles County?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "St Charles County (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-84394",
+      "type": "1-hop",
+      "question": "What is the original language of Spirited Away?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Spirited Away (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-67429",
+      "type": "1-hop",
+      "question": "When did James Franco start work?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "James Franco (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-17759",
+      "type": "1-hop",
+      "question": "tell me the street address for Sonoma State University.",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Sonoma State University (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-82814",
+      "type": "1-hop",
+      "question": "What is the elevation above sea level for Tabriz?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Tabriz (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-90572",
+      "type": "1-hop",
+      "question": "What is the title of Sex and the City 2?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Sex and the City 2 (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-3709",
+      "type": "1-hop",
+      "question": "What is the ISNI for Ricky Nelson?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Ricky Nelson (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-93146",
+      "type": "1-hop",
+      "question": "What visual artwork has Roger Corman as producer?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Roger Corman (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-79816",
+      "type": "2-hop",
+      "question": "What is the draught of the Royal Navy-operated cruise ship?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Royal Navy (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-68510",
+      "type": "2-hop",
+      "question": "Which website represents the US colleges and universities attended by Tyrese Gibson?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "Tyrese Gibson (persis, 1)",
+        "US (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-79947",
+      "type": "2-hop",
+      "question": "Which OSM tag or key represents the Armenia's religious agency?",
+      "has_find": true,
+      "found": false,
+      "missing": [
+        "armenians"
+      ],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Armenia (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-72310",
+      "type": "2-hop",
+      "question": "What was the starting date of the military conflict in which Mexico took part?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 1,
+      "mentions": [
+        "Mexico (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-33525",
+      "type": "2-hop",
+      "question": "What is the official website of the administrative territorial entity that contains the administrative division Memphis?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Memphis (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-11451",
+      "type": "2-hop",
+      "question": "what is the start time for the industry in belgium",
+      "has_find": true,
+      "found": false,
+      "missing": [
+        "belgium"
+      ],
+      "has_anchor": true,
+      "candidates": 0,
+      "selected": 0,
+      "mentions": []
+    },
+    {
+      "id": "train-21122",
+      "type": "2-hop",
+      "question": "What is the work period (start) for the person who is a member of Nine Inch Nails?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Nine Inch Nails (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-24816",
+      "type": "2-hop",
+      "question": "When was the concluding point of the Seven Years' War?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Seven Years War (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-69022",
+      "type": "2-hop",
+      "question": "When was the rock band that's famous for Skate punk created?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "the rock (persis, 1)",
+        "Skate punk (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-29185",
+      "type": "2-hop",
+      "question": "For the person who is famous for the dark wave, which male-given name is his given name?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "dark wave (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-14767",
+      "type": "3-hop+",
+      "question": "What is the language associated with the website http://www.arlingtontx.gov/ which is the American city where New York Yankee Chris Martin was born?",
+      "has_find": true,
+      "found": false,
+      "missing": [
+        "new york yankees"
+      ],
+      "has_anchor": false,
+      "candidates": 9,
+      "selected": 8,
+      "mentions": [
+        "New York (persis, 3)",
+        "Chris Martin (persis, 6)"
+      ]
+    },
+    {
+      "id": "train-25344",
+      "type": "3-hop+",
+      "question": "How many subscribers does the user have its subreddit of bengalilanguage, for the language that is the native language of Rabindranath Tagore (the one that is an employee of University of Calcutta)?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "University of Calcutta (persis, 1)",
+        "Rabindranath Tagore (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-80225",
+      "type": "3-hop+",
+      "question": "The movie that comes after Hellboy (released in Canada) had which place of release on 2008-10-16?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 4,
+      "selected": 2,
+      "mentions": [
+        "Hellboy (persis, 3)",
+        "Canada (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-78258",
+      "type": "3-hop+",
+      "question": "How many subscribers are there for the Twitter username tomhanks of the person who has a well-known work titled Philadelphia that mainly portrays AIDS?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 6,
+      "selected": 4,
+      "mentions": [
+        "Philadelphia (persis, 3)",
+        "AIDS (persis, 1)",
+        "Twitter (indeks, 2)"
+      ]
+    },
+    {
+      "id": "train-20524",
+      "type": "3-hop+",
+      "question": "When did the Alabama county that is named after James Monroe who was in the 1st United States Congress have a population of 22803?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 6,
+      "selected": 3,
+      "mentions": [
+        "1st United States Congress (persis, 1)",
+        "James Monroe (persis, 3)",
+        "Alabama (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-60216",
+      "type": "3-hop+",
+      "question": "Where was the film that is different from Glory (which was nominated for a Golden Globe Award for Best Screenplay) published on 2018-01-04?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 4,
+      "selected": 2,
+      "mentions": [
+        "Golden Globe Award for Best Screenplay (persis, 1)",
+        "Glory (persis, 3)"
+      ]
+    },
+    {
+      "id": "train-79471",
+      "type": "3-hop+",
+      "question": "Where was the film with Keith Richards, who was educated at the London School of Economics, published in 2008-04-04?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "London School of Economics (persis, 1)",
+        "Keith Richards (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-43131",
+      "type": "3-hop+",
+      "question": "When was the production designer of Iron Man 2 (the one that was nominated for Saturn Award for Best Actor) born?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 4,
+      "selected": 2,
+      "mentions": [
+        "Saturn Award for Best Actor (persis, 1)",
+        "Iron Man 2 (persis, 3)"
+      ]
+    },
+    {
+      "id": "train-90439",
+      "type": "3-hop+",
+      "question": "What is the dissolution date for the film-production company that equals the production company of Carry On (the one that origins from United Kingdom)?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "Carry On (persis, 2)",
+        "United Kingdom (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-28368",
+      "type": "3-hop+",
+      "question": "What is the Twitter username of the American football team whose member player William Powell is a running back?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 6,
+      "selected": 4,
+      "mentions": [
+        "American football (persis, 1)",
+        "William Powell (persis, 3)",
+        "Twitter (indeks, 2)"
+      ]
+    },
+    {
+      "id": "train-43986",
+      "type": "perbandingan",
+      "question": "Which is longer, Bolero produced by Yoram Globus or Victor Victoria?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 5,
+      "selected": 3,
+      "mentions": [
+        "Yoram Globus (persis, 1)",
+        "Victor Victoria (persis, 1)",
+        "Bolero (persis, 3)"
+      ]
+    },
+    {
+      "id": "train-7312",
+      "type": "perbandingan",
+      "question": "Does The Edge of Night or American Masters have fewer seasons?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "The Edge of Night (persis, 1)",
+        "American Masters (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-5614",
+      "type": "perbandingan",
+      "question": "Which is shorter, The Wolfman or Grease?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "The Wolfman (persis, 1)",
+        "Grease (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-67603",
+      "type": "perbandingan",
+      "question": "Who is shorter, Dave Foley (the one that is the citizen of United States of America) or Alyson Hannigan?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 4,
+      "selected": 3,
+      "mentions": [
+        "United States of America (persis, 1)",
+        "Dave Foley (persis, 2)",
+        "Alyson Hannigan (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-7061",
+      "type": "perbandingan",
+      "question": "Which has a greater number of seats, the Christian Democratic Union or Kuomintang?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "Christian Democratic Union (persis, 1)",
+        "Kuomintang (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-21867",
+      "type": "perbandingan",
+      "question": "Which one, Pina or Angel (the one whose distributor is Paramount Pictures), has less duration?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 12,
+      "selected": 3,
+      "mentions": [
+        "Paramount Pictures (persis, 1)",
+        "Pina (persis, 1)",
+        "Angel (persis, 10)"
+      ]
+    },
+    {
+      "id": "train-7069",
+      "type": "perbandingan",
+      "question": "Which one has more seasons, Hercules (with Diedrich Bader as a voice actor) or WCW Monday Nitro ?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 10,
+      "selected": 3,
+      "mentions": [
+        "WCW Monday Nitro (persis, 1)",
+        "Diedrich Bader (persis, 1)",
+        "Hercules (persis, 8)"
+      ]
+    },
+    {
+      "id": "train-19305",
+      "type": "perbandingan",
+      "question": "Who is taller, Kathie Lee Gifford or Kristin Chenoweth?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "Kathie Lee Gifford (persis, 1)",
+        "Kristin Chenoweth (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-34397",
+      "type": "perbandingan",
+      "question": "Which has less marriageable age, Singapore that is the geographic distribution of Overseas Chinese or Brunei?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 5,
+      "selected": 3,
+      "mentions": [
+        "Overseas Chinese (persis, 1)",
+        "Singapore (persis, 3)",
+        "Brunei (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-32066",
+      "type": "perbandingan",
+      "question": "Which has a lesser area, Franklin County (whose area is 4518 square kilometres) or Oxford County?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 11,
+      "selected": 2,
+      "mentions": [
+        "Franklin County (persis, 10)",
+        "Oxford County (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-10845",
+      "type": "agregasi",
+      "question": "How many India states have a  female population of 28000 or an urban population not equal to 660000?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 3,
+      "selected": 1,
+      "mentions": [
+        "India (persis, 3)"
+      ]
+    },
+    {
+      "id": "train-74467",
+      "type": "agregasi",
+      "question": "How many baseball positions are associated with the person with the Twitter username of AROD?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 3,
+      "mentions": [
+        "baseball (persis, 1)",
+        "Twitter (indeks, 2)"
+      ]
+    },
+    {
+      "id": "train-87973",
+      "type": "agregasi",
+      "question": "How many arts festivals are in Venice which is the twinned administrative body of Trieste or were not founded in 1946?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 3,
+      "mentions": [
+        "Venice (persis, 2)",
+        "Trieste (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-14737",
+      "type": "agregasi",
+      "question": "How many public universities are located in Brisband that have the dialing code 07387?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 2,
+      "selected": 1,
+      "mentions": [
+        "Brisband (indeks, 2)"
+      ]
+    },
+    {
+      "id": "train-82491",
+      "type": "agregasi",
+      "question": "How many universities have postal code 58202-8193 or have ISNI 0000 0001 2336 6580?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 0,
+      "selected": 0,
+      "mentions": []
+    },
+    {
+      "id": "train-92257",
+      "type": "agregasi",
+      "question": "How many soundtrack album are created in Israel (the one that is the release region of Eternal Sunshine of the Spotless Mind) and whose publication date is not in 2018?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "Eternal Sunshine of the Spotless Mind (persis, 1)",
+        "Israel (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-91613",
+      "type": "agregasi",
+      "question": "How many entities of electronic music are associated with a famous person whose ISNI is 0000 0001 1449 4679 ?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 0,
+      "selected": 0,
+      "mentions": []
+    },
+    {
+      "id": "train-8646",
+      "type": "agregasi",
+      "question": "How many awards are out there whose official website is  https://www.oscars.org/ or whose owner is General Growth Properties ?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "General Growth Properties (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-13400",
+      "type": "agregasi",
+      "question": "Hayao Miyazaki scripted how many animated movies?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Hayao Miyazaki (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-87842",
+      "type": "agregasi",
+      "question": "How many singles come from the USA or have the record label Nettwerk?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "USA (persis, 1)",
+        "Nettwerk (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-69674",
+      "type": "kendala",
+      "question": "How many Twitter subscribers does the person who was nominated for a Golden Raspberry Award for Worst Supporting Actress in 2006 (username MRodOfficial) have?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "Golden Raspberry Award for Worst Supporting Actress (persis, 1)",
+        "Twitter (indeks, 2)"
+      ]
+    },
+    {
+      "id": "train-50159",
+      "type": "kendala",
+      "question": "What is an edition number of the Summer Olympic Games began on 1912?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 0,
+      "selected": 0,
+      "mentions": []
+    },
+    {
+      "id": "train-49994",
+      "type": "kendala",
+      "question": "Tell me the date of birth for the member of Gillingham F.C.  (the end time of this statement is 1953)",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Gillingham F C (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-80715",
+      "type": "kendala",
+      "question": "Jerome Flynn is cast in what role on Game of Thrones, which had its finale on 2019-05-19?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 4,
+      "selected": 2,
+      "mentions": [
+        "Game of Thrones (persis, 3)",
+        "Jerome Flynn (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-66503",
+      "type": "kendala",
+      "question": "Which person received the Academy Award for Best Visual Effects (the subject of this statement is 58th Academy Awards)?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "Academy Award for Best Visual Effects (persis, 1)",
+        "58th Academy Awards (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-25820",
+      "type": "kendala",
+      "question": "Which county in Texas containing Greater Houston  has a population of 241481",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "Greater Houston (persis, 1)",
+        "Texas (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-19575",
+      "type": "kendala",
+      "question": "Which website represents the Primetime Emmy won by Edward Herrmann in 1999?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Edward Herrmann (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-12347",
+      "type": "kendala",
+      "question": "What administrative territorial entity's nominal GDP is not 830000000 United States dollars on the date 1961-01-01?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "United States (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-48502",
+      "type": "kendala",
+      "question": "Which legislative term ended in 1827?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 0,
+      "selected": 0,
+      "mentions": []
+    },
+    {
+      "id": "train-7909",
+      "type": "kendala",
+      "question": "Which Dunfermline native died prior to 2004?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Dunfermline (persis, 1)"
+      ]
+    }
+  ]
+}

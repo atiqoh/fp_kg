@@ -13,4 +13,5 @@ CONFIG = yaml.safe_load((ROOT / "configs/config.yaml").read_text())
 def get_driver():
     cfg = CONFIG["neo4j"]
     return GraphDatabase.driver(
-        cfg["uri"], auth=(cfg["user"], os.environ["NEO4J_PASSWORD"]))
+        cfg["uri"], auth=(cfg["user"], os.environ["NEO4J_PASSWORD"]),
+        notifications_disabled_classifications=["DEPRECATION"])

@@ -1,0 +1,944 @@
+{
+  "seed": 42,
+  "per_type": 10,
+  "summary": {
+    "1-hop": {
+      "soal_dengan_find": 10,
+      "semua_entitas_ditemukan_persen": 100.0,
+      "rata_kandidat": 1.2,
+      "rata_terpilih": 1.2,
+      "soal_tanpa_find": 0,
+      "tanpa_find_petunjuk_ditemukan_persen": null,
+      "tanpa_find_rata_kandidat": null
+    },
+    "2-hop": {
+      "soal_dengan_find": 10,
+      "semua_entitas_ditemukan_persen": 100.0,
+      "rata_kandidat": 1.2,
+      "rata_terpilih": 1.1,
+      "soal_tanpa_find": 0,
+      "tanpa_find_petunjuk_ditemukan_persen": null,
+      "tanpa_find_rata_kandidat": null
+    },
+    "3-hop+": {
+      "soal_dengan_find": 10,
+      "semua_entitas_ditemukan_persen": 90.0,
+      "rata_kandidat": 3.1,
+      "rata_terpilih": 2.3,
+      "soal_tanpa_find": 0,
+      "tanpa_find_petunjuk_ditemukan_persen": null,
+      "tanpa_find_rata_kandidat": null
+    },
+    "perbandingan": {
+      "soal_dengan_find": 10,
+      "semua_entitas_ditemukan_persen": 100.0,
+      "rata_kandidat": 4.4,
+      "rata_terpilih": 2.4,
+      "soal_tanpa_find": 0,
+      "tanpa_find_petunjuk_ditemukan_persen": null,
+      "tanpa_find_rata_kandidat": null
+    },
+    "agregasi": {
+      "soal_dengan_find": 7,
+      "semua_entitas_ditemukan_persen": 100.0,
+      "rata_kandidat": 2.57,
+      "rata_terpilih": 2.0,
+      "soal_tanpa_find": 3,
+      "tanpa_find_petunjuk_ditemukan_persen": 66.7,
+      "tanpa_find_rata_kandidat": 5.67
+    },
+    "kendala": {
+      "soal_dengan_find": 8,
+      "semua_entitas_ditemukan_persen": 100.0,
+      "rata_kandidat": 3.62,
+      "rata_terpilih": 1.88,
+      "soal_tanpa_find": 2,
+      "tanpa_find_petunjuk_ditemukan_persen": 100.0,
+      "tanpa_find_rata_kandidat": 0.0
+    },
+    "semua": {
+      "soal_dengan_find": 55,
+      "semua_entitas_ditemukan_persen": 98.2,
+      "rata_kandidat": 2.65,
+      "rata_terpilih": 1.8,
+      "soal_tanpa_find": 5,
+      "tanpa_find_petunjuk_ditemukan_persen": 80.0,
+      "tanpa_find_rata_kandidat": 3.4
+    }
+  },
+  "rows": [
+    {
+      "id": "train-20361",
+      "type": "1-hop",
+      "question": "What is the start time for the 1980 Winter Olympics?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "1980 Winter Olympics (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-4918",
+      "type": "1-hop",
+      "question": "What is S.K. Sturm Graz's twitter username?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "S K Sturm Graz (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-50299",
+      "type": "1-hop",
+      "question": "What is the television film which has Helena Bonham Carter as a cast member?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Helena Bonham Carter (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-45338",
+      "type": "1-hop",
+      "question": "What is the ISNI for Gil Bellows?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Gil Bellows (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-40421",
+      "type": "1-hop",
+      "question": "What is the OS grid reference of Fulham?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Fulham (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-25846",
+      "type": "1-hop",
+      "question": "What television film was produced by Irwin Allen?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Irwin Allen (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-18864",
+      "type": "1-hop",
+      "question": "Which official website belongs to Cloris Leachman?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Cloris Leachman (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-16038",
+      "type": "1-hop",
+      "question": "When was Jack Elam born?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Jack Elam (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-77135",
+      "type": "1-hop",
+      "question": "What is Osamu Tezuka's Google Doodle?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 3,
+      "selected": 3,
+      "mentions": [
+        "Osamu Tezuka (persis, 1)",
+        "Google (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-6158",
+      "type": "1-hop",
+      "question": "What is Shakti Kapoor's ISNI?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Shakti Kapoor (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-5729",
+      "type": "2-hop",
+      "question": "Tell me the person who composed the animated feature film that has the voice actor Frances McDormand.",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Frances McDormand (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-18568",
+      "type": "2-hop",
+      "question": "When did the thrash metal that origins from Canada begin?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Canada (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-41242",
+      "type": "2-hop",
+      "question": "What is the Iconclass notation of the political ideology of William Blake?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "William Blake (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-43934",
+      "type": "2-hop",
+      "question": "What is the date of birth of the person whose work location is in Bochum?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Bochum (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-94100",
+      "type": "2-hop",
+      "question": "What is the area of the ceremonial county of England that includes Leicester?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "England (persis, 2)",
+        "Leicester (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-5125",
+      "type": "2-hop",
+      "question": "Which is the birth name of the alumnus of the University of San Diego?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "University of San Diego (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-37247",
+      "type": "2-hop",
+      "question": "When was the conclusion of the career of Yoko Ono's husband?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Yoko Ono (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-77357",
+      "type": "2-hop",
+      "question": "When was the film that was produced by Rachael Leigh Cook published?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Rachael Leigh Cook (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-41534",
+      "type": "2-hop",
+      "question": "Tell me the movie that is part of the film series that has a script written by George Seaton.",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "George Seaton (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-82674",
+      "type": "2-hop",
+      "question": "When was the one who has Westport as his city of birth born?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Westport (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-93217",
+      "type": "3-hop+",
+      "question": "Where was the visual artwork that derives The Goonies (the one that is developed by Konami), published on 1985-12-19 ?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "The Goonies (persis, 2)",
+        "Konami (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-43815",
+      "type": "3-hop+",
+      "question": "When was a population of 123798 recorded for the city with resident Bryan Adams, an MTV VMA nominee for Best Male Video?",
+      "has_find": true,
+      "found": false,
+      "missing": [
+        "mtv video music award for best male video"
+      ],
+      "has_anchor": true,
+      "candidates": 4,
+      "selected": 3,
+      "mentions": [
+        "Bryan Adams (persis, 2)",
+        "MTV (persis, 1)",
+        "Video (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-1066",
+      "type": "3-hop+",
+      "question": "What album of a band, cast in Night at the Museum: Battle of the Smithsonian (the one that has Owen Wilson as a cast member), do we know ?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "Night at the Museum Battle of the Smithsonian (persis, 2)",
+        "Owen Wilson (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-25146",
+      "type": "3-hop+",
+      "question": "What is the official website for an occupation which matches the occupation of Marilyn Monroe (the one that was born in Los Angeles) ?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "Marilyn Monroe (persis, 2)",
+        "Los Angeles (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-66289",
+      "type": "3-hop+",
+      "question": "What is the nickname of the studio album made in England that contains Shripshore?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "England (persis, 2)",
+        "Shripshore (indeks, 1)"
+      ]
+    },
+    {
+      "id": "train-53007",
+      "type": "3-hop+",
+      "question": "What is the official website for the television series that originally broadcast Animaniacs (the one that is created by Tom Ruegger)?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "Tom Ruegger (persis, 1)",
+        "Animaniacs (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-24517",
+      "type": "3-hop+",
+      "question": "Where is the film published which has a publication date of 1995-08-03 and is derived from Batman Forever (the one whose game mode is single-player video game)?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "single player video game (persis, 1)",
+        "Batman Forever (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-33556",
+      "type": "3-hop+",
+      "question": "When did a Swiss capital, where James Joyce (the one that influenced Joyce Carol Oates) died, reach 439,322 inhabitants?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 3,
+      "mentions": [
+        "Joyce Carol Oates (persis, 1)",
+        "James Joyce (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-52717",
+      "type": "3-hop+",
+      "question": "Since when is the designated IOC country code SGP designated to a sovereign state which serves as the narrative location of English-language Pirates of the Caribbean: At World's End ?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "Pirates of the Caribbean At World s End (persis, 2)",
+        "Since (indeks, 1)"
+      ]
+    },
+    {
+      "id": "train-15816",
+      "type": "3-hop+",
+      "question": "When was the break-up of the movie production company that distributed Idaho, which originated in the USA?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 3,
+      "selected": 3,
+      "mentions": [
+        "Idaho (persis, 2)",
+        "USA (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-10736",
+      "type": "perbandingan",
+      "question": "Which movie is longer, Bernie or Austin Powers: The Spy Who Shagged Me?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "Austin Powers The Spy Who Shagged Me (persis, 1)",
+        "Bernie (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-44328",
+      "type": "perbandingan",
+      "question": "Who is taller, Leon Trotsky or Lucy Liu?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "Leon Trotsky (persis, 1)",
+        "Lucy Liu (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-11251",
+      "type": "perbandingan",
+      "question": "Which has fewer students, University of Queensland or Barnard College?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "University of Queensland (persis, 1)",
+        "Barnard College (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-41936",
+      "type": "perbandingan",
+      "question": "Which area is smaller, Truro or Allahabad?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "Truro (persis, 1)",
+        "Allahabad (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-40095",
+      "type": "perbandingan",
+      "question": "Which has the longer running time, The Gathering Storm (English language) or The Trouble with Harry?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 3,
+      "selected": 3,
+      "mentions": [
+        "The Trouble with Harry (persis, 1)",
+        "The Gathering Storm (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-70520",
+      "type": "perbandingan",
+      "question": "Does Hamlet, with Robin Williams as a cast member, or Unstoppable, produced by Avi Lerner, have the longer running time?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 15,
+      "selected": 4,
+      "mentions": [
+        "Robin Williams (persis, 1)",
+        "Avi Lerner (persis, 1)",
+        "Hamlet (persis, 11)",
+        "Unstoppable (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-30716",
+      "type": "perbandingan",
+      "question": "Which one, Sherbrooke or Shiraz (the one whose population is 848289), has greater area?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "Sherbrooke (persis, 1)",
+        "Shiraz (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-94218",
+      "type": "perbandingan",
+      "question": "Which one has fewer kids, Julianne Moore or Elizabeth Hurley?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 2,
+      "selected": 2,
+      "mentions": [
+        "Julianne Moore (persis, 1)",
+        "Elizabeth Hurley (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-4939",
+      "type": "perbandingan",
+      "question": "Which one is of shorter duration, Whip It or The A-Team (the one whose narrative location is Mexico) ?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 5,
+      "selected": 3,
+      "mentions": [
+        "The A Team (persis, 2)",
+        "Whip It (persis, 1)",
+        "Mexico (persis, 2)"
+      ]
+    },
+    {
+      "id": "train-85358",
+      "type": "perbandingan",
+      "question": "Which movie is longer, Cleopatra (the one whose duration is 177 minute) or Hollyoaks?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 8,
+      "selected": 2,
+      "mentions": [
+        "Cleopatra (persis, 7)",
+        "Hollyoaks (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-65688",
+      "type": "agregasi",
+      "question": "How many agencies were established prior to 1919?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 0,
+      "selected": 0,
+      "mentions": []
+    },
+    {
+      "id": "train-76239",
+      "type": "agregasi",
+      "question": "How many languages are shared between Mike Mills (the one that uses the language American English) and MacOS?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 4,
+      "selected": 3,
+      "mentions": [
+        "Mike Mills (persis, 2)",
+        "American English (persis, 1)",
+        "MacOS (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-17999",
+      "type": "agregasi",
+      "question": "How many television films whose director of photography is Joseph F. Biroc or whose producer is Mel Gibson who was born on 1956-01-03?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 4,
+      "selected": 4,
+      "mentions": [
+        "Joseph F Biroc (persis, 1)",
+        "Mel Gibson (persis, 2)",
+        "photography (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-53874",
+      "type": "agregasi",
+      "question": "How many in electronic music are in the genre of The Velvet Underground, (the one whose genre is avant-garde music), or have an inception time not in 2005?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "The Velvet Underground (persis, 2)",
+        "avant garde music (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-11110",
+      "type": "agregasi",
+      "question": "What number of studio albums are titled Neil Young?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 7,
+      "selected": 1,
+      "mentions": [
+        "Neil Young (persis, 7)"
+      ]
+    },
+    {
+      "id": "train-78540",
+      "type": "agregasi",
+      "question": "Which movies are not published in 1994 or titled David Copperfield?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 10,
+      "selected": 8,
+      "mentions": [
+        "David Copperfield (persis, 10)"
+      ]
+    },
+    {
+      "id": "train-41767",
+      "type": "agregasi",
+      "question": "How many news piece were nominated for Primetime Emm Award via David Cross (whose religion is atheism) ?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 4,
+      "selected": 2,
+      "mentions": [
+        "David Cross (persis, 3)",
+        "atheism (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-88674",
+      "type": "agregasi",
+      "question": "How many private universities belong to the USA or have the IPv4 routing prefix 128.2.0.0/16?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "USA (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-87233",
+      "type": "agregasi",
+      "question": "How many research universities were the place of National Basketball Association Draft that took place at Arizona State University ?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Arizona State University (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-51638",
+      "type": "agregasi",
+      "question": "How many 3D films have origins in United States of America?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "United States of America (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-87904",
+      "type": "kendala",
+      "question": "How much were the box office receipts for the visual artwork based on Lost in Space, which had a 3 season run?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 1,
+      "mentions": [
+        "Lost in Space (persis, 3)"
+      ]
+    },
+    {
+      "id": "train-30110",
+      "type": "kendala",
+      "question": "What is the subject of 'diplomatic relation' in 'Cuba (the one whose nominal GDP is 11405957317.0732 USD)  has a diplomatic relation with Taiwan,' ?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 4,
+      "selected": 2,
+      "mentions": [
+        "Cuba (persis, 3)",
+        "Taiwan (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-10920",
+      "type": "kendala",
+      "question": "Who is the human that was born within the city of the Joined together States that offers border with Decatur (the one whose populace is 55816)",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "Decatur (persis, 3)"
+      ]
+    },
+    {
+      "id": "train-7240",
+      "type": "kendala",
+      "question": "Which has the most seasons among the theatrical genres whose episode count is less than 3400?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 0,
+      "selected": 0,
+      "mentions": []
+    },
+    {
+      "id": "train-35020",
+      "type": "kendala",
+      "question": "Of the feature films published before 1993, which has the longest duration?",
+      "has_find": false,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 0,
+      "selected": 0,
+      "mentions": []
+    },
+    {
+      "id": "train-44159",
+      "type": "kendala",
+      "question": "What is the time period that 4.3 percent is the inflation rate of the state that has Papua New Guinea–United States diplomatic relations with the United States of America?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 3,
+      "selected": 3,
+      "mentions": [
+        "United States of America (persis, 1)",
+        "Papua New Guinea (persis, 1)",
+        "United States (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-12295",
+      "type": "kendala",
+      "question": "What association football club has a member named Gordon Brown (that was born in Dunfermline) having played 137 games?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 9,
+      "selected": 3,
+      "mentions": [
+        "association football (persis, 1)",
+        "Gordon Brown (persis, 7)",
+        "Dunfermline (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-35877",
+      "type": "kendala",
+      "question": "What is its title of the film that received the Academy Award for Best Supporting Actress (the one winned by Mercedes Ruehl)?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": true,
+      "candidates": 1,
+      "selected": 1,
+      "mentions": [
+        "Academy Award for Best Supporting Actress (persis, 1)"
+      ]
+    },
+    {
+      "id": "train-15429",
+      "type": "kendala",
+      "question": "What is the title for The Wizard of Oz, published on 1950-01-01?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 3,
+      "selected": 2,
+      "mentions": [
+        "The Wizard of Oz (persis, 3)"
+      ]
+    },
+    {
+      "id": "train-57715",
+      "type": "kendala",
+      "question": "For Cuba (the one whose out-of-school children number is 103722), at what time point is its nominal GDP 80656100000 United States dollars?",
+      "has_find": true,
+      "found": true,
+      "missing": [],
+      "has_anchor": false,
+      "candidates": 3,
+      "selected": 1,
+      "mentions": [
+        "Cuba (persis, 3)"
+      ]
+    }
+  ]
+}
