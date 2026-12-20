@@ -21,11 +21,12 @@ def main():
     print("\nContoh entitas:", entity_id)
     print(json.dumps(entity, indent=2)[:1500])
 
-    for name in ["train.json", "val.json"]:
-        data = load_json(name)
-        print(f"\n{name}: {len(data)} pertanyaan")
-        print("Kolom   :", list(data[0].keys()))
-        print("Contoh  :", data[0]["question"])
+    train, val = load_json("train.json"), load_json("val.json")
+    print("\ntrain.json:", len(train), "pertanyaan")
+    print("val.json  :", len(val), "pertanyaan")
+    print("Kolom     :", list(train[0].keys()))
+    # contoh hanya dari train, karena soal uji diambil dari val
+    print("Contoh    :", train[0]["question"])
 
 
 if __name__ == "__main__":
