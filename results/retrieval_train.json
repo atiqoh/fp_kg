@@ -1,0 +1,134 @@
+{
+  "seed": 44,
+  "per_type": 30,
+  "summary": [
+    {
+      "type": "1-hop",
+      "hops": 1,
+      "max_facts": null,
+      "answer_found_percent": 100.0,
+      "mean_facts": 299.2,
+      "mean_tokens_estimate": 4328
+    },
+    {
+      "type": "1-hop",
+      "hops": 1,
+      "max_facts": 50,
+      "answer_found_percent": 93.3,
+      "mean_facts": 27.9,
+      "mean_tokens_estimate": 425
+    },
+    {
+      "type": "1-hop",
+      "hops": 1,
+      "max_facts": 100,
+      "answer_found_percent": 96.7,
+      "mean_facts": 39.1,
+      "mean_tokens_estimate": 587
+    },
+    {
+      "type": "1-hop",
+      "hops": 1,
+      "max_facts": 200,
+      "answer_found_percent": 96.7,
+      "mean_facts": 52.2,
+      "mean_tokens_estimate": 806
+    },
+    {
+      "type": "1-hop",
+      "hops": 2,
+      "max_facts": null,
+      "answer_found_percent": 100.0,
+      "mean_facts": 22045.4,
+      "mean_tokens_estimate": 345719
+    },
+    {
+      "type": "1-hop",
+      "hops": 2,
+      "max_facts": 50,
+      "answer_found_percent": 86.7,
+      "mean_facts": 50.0,
+      "mean_tokens_estimate": 771
+    },
+    {
+      "type": "1-hop",
+      "hops": 2,
+      "max_facts": 100,
+      "answer_found_percent": 93.3,
+      "mean_facts": 100.0,
+      "mean_tokens_estimate": 1523
+    },
+    {
+      "type": "1-hop",
+      "hops": 2,
+      "max_facts": 200,
+      "answer_found_percent": 93.3,
+      "mean_facts": 200.0,
+      "mean_tokens_estimate": 3034
+    },
+    {
+      "type": "2-hop",
+      "hops": 1,
+      "max_facts": null,
+      "answer_found_percent": 0.0,
+      "mean_facts": 1326.6,
+      "mean_tokens_estimate": 21089
+    },
+    {
+      "type": "2-hop",
+      "hops": 1,
+      "max_facts": 50,
+      "answer_found_percent": 0.0,
+      "mean_facts": 41.5,
+      "mean_tokens_estimate": 586
+    },
+    {
+      "type": "2-hop",
+      "hops": 1,
+      "max_facts": 100,
+      "answer_found_percent": 0.0,
+      "mean_facts": 64.1,
+      "mean_tokens_estimate": 930
+    },
+    {
+      "type": "2-hop",
+      "hops": 1,
+      "max_facts": 200,
+      "answer_found_percent": 0.0,
+      "mean_facts": 97.3,
+      "mean_tokens_estimate": 1470
+    },
+    {
+      "type": "2-hop",
+      "hops": 2,
+      "max_facts": null,
+      "answer_found_percent": 100.0,
+      "mean_facts": 42224.9,
+      "mean_tokens_estimate": 673424
+    },
+    {
+      "type": "2-hop",
+      "hops": 2,
+      "max_facts": 50,
+      "answer_found_percent": 76.7,
+      "mean_facts": 50.0,
+      "mean_tokens_estimate": 757
+    },
+    {
+      "type": "2-hop",
+      "hops": 2,
+      "max_facts": 100,
+      "answer_found_percent": 80.0,
+      "mean_facts": 100.0,
+      "mean_tokens_estimate": 1480
+    },
+    {
+      "type": "2-hop",
+      "hops": 2,
+      "max_facts": 200,
+      "answer_found_percent": 83.3,
+      "mean_facts": 200.0,
+      "mean_tokens_estimate": 2962
+    }
+  ]
+}

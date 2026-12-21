@@ -19,10 +19,12 @@ def plain(text):
 
 
 def has_answer(fact, answer):
-    target = plain(answer)
-    if target in (plain(fact["subject"]), plain(fact["object"])):
-        return True
-    return f" {target} " in f' {plain(fact["qualifiers"])} '
+    """Jawaban harus sama persis dengan subjek, objek, atau nilai qualifier."""
+    values = [fact["subject"], fact["object"]]
+    for part in fact["qualifiers"].split("; "):
+        value = part.split(": ", 1)[-1]
+        values += [value] + value.split(", ")
+    return plain(answer) in {plain(v) for v in values if v}
 
 
 def check(retriever, index, item, kind, hops):

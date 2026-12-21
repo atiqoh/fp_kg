@@ -19,3 +19,7 @@ generator_cadangan:
 judge:                # Gemini
   model: gemini-3.1-flash-lite
   temperature: 0
+
+retrieval:
+  hops: 2             # ablasi memakai 1, 2, dan 3
+  max_facts: 200      # dipilih dari results/retrieval_train.json (soal train)
