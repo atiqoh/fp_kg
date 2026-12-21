@@ -17,11 +17,15 @@ MAX_FUZZY = 3          # kandidat cadangan terbanyak per sebutan
 
 
 def tokenize(text):
-    """Pecah menjadi kata tanpa aksen dan tanda baca; 75,200 menjadi 75200."""
+    """Pecah menjadi kata tanpa aksen dan tanda baca; 75,200 menjadi 75200.
+
+    Angka nol di depan dibuang, jadi 1980-02-14 sama dengan 1980/2/14.
+    """
     text = unicodedata.normalize("NFKD", str(text))
     text = "".join(ch for ch in text if not unicodedata.combining(ch))
     text = re.sub(r"(?<=\d),(?=\d{3}\b)", "", text)
-    return re.findall(r"\w+", text)
+    return [(token.lstrip("0") or "0") if token.isdigit() else token
+            for token in re.findall(r"\w+", text)]
 
 
 def make_key(tokens):

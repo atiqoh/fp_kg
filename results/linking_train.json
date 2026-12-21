@@ -42,7 +42,7 @@
       "soal_dengan_find": 7,
       "semua_entitas_ditemukan_persen": 100.0,
       "rata_kandidat": 2.57,
-      "rata_terpilih": 2.0,
+      "rata_terpilih": 1.86,
       "soal_tanpa_find": 3,
       "tanpa_find_petunjuk_ditemukan_persen": 66.7,
       "tanpa_find_rata_kandidat": 5.67
@@ -51,7 +51,7 @@
       "soal_dengan_find": 8,
       "semua_entitas_ditemukan_persen": 100.0,
       "rata_kandidat": 3.62,
-      "rata_terpilih": 1.88,
+      "rata_terpilih": 1.75,
       "soal_tanpa_find": 2,
       "tanpa_find_petunjuk_ditemukan_persen": 100.0,
       "tanpa_find_rata_kandidat": 0.0
@@ -60,7 +60,7 @@
       "soal_dengan_find": 55,
       "semua_entitas_ditemukan_persen": 98.2,
       "rata_kandidat": 2.65,
-      "rata_terpilih": 1.8,
+      "rata_terpilih": 1.76,
       "soal_tanpa_find": 5,
       "tanpa_find_petunjuk_ditemukan_persen": 80.0,
       "tanpa_find_rata_kandidat": 3.4
@@ -692,7 +692,7 @@
       "missing": [],
       "has_anchor": true,
       "candidates": 4,
-      "selected": 4,
+      "selected": 3,
       "mentions": [
         "Joseph F Biroc (persis, 1)",
         "Mel Gibson (persis, 2)",
@@ -921,7 +921,7 @@
       "missing": [],
       "has_anchor": false,
       "candidates": 3,
-      "selected": 2,
+      "selected": 1,
       "mentions": [
         "The Wizard of Oz (persis, 3)"
       ]
