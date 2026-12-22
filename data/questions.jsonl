@@ -1,0 +1,10 @@
+{"question_id": "val-7668", "type": "1-hop", "question": "What is the Munzinger IBA for Meg Ryan?", "gold_answers": ["00000020926"]}
+{"question_id": "val-1472", "type": "1-hop", "question": "What is the duration of Water for Elephants?", "gold_answers": ["120 minute"]}
+{"question_id": "val-344", "type": "1-hop", "question": "Which person was born in Coral Gables?", "gold_answers": ["Mimi Rogers"]}
+{"question_id": "val-6345", "type": "2-hop", "question": "What is the sRGB color hex triplet for the red that is the origin of the name St. Louis Cardinals?", "gold_answers": ["C41E3A"]}
+{"question_id": "val-5667", "type": "2-hop", "question": "What is the ISNI for the higher education institution headquartered in Sacramento?", "gold_answers": ["0000 0001 2169 6543"]}
+{"question_id": "val-5085", "type": "2-hop", "question": "What is the title of the visual artwork produced by Bryan Burk?", "gold_answers": ["Super 8"]}
+{"question_id": "val-2298", "type": "3-hop+", "question": "What is the language associated with http://www.goldenglobes.com, the official website of an award that was nominated to Cars 2 (the movie that was released in Indonesia among other places) ?", "gold_answers": ["English"]}
+{"question_id": "val-11141", "type": "perbandingan", "question": "Which has fewer seasons, Working Girl whose end time is 1990-08-27 or South Park that derives South Park: Bigger, Longer & Uncut?", "gold_answers": ["Working Girl"]}
+{"question_id": "val-1845", "type": "agregasi", "question": "How many big cities whose demonym is Rijselnaar or whose Swedish urban area code is T3452?", "gold_answers": ["2"]}
+{"question_id": "val-10488", "type": "kendala", "question": "How long is the movie published on 2009-03-06 (the place of publication of this statement is United Kingdom)?", "gold_answers": ["105 minute"]}
