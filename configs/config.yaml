@@ -22,4 +22,5 @@ judge:                # Gemini
 
 retrieval:
   hops: 2             # ablasi memakai 1, 2, dan 3
-  max_facts: 200      # dipilih dari results/retrieval_train.json (soal train)
+  max_facts: 200      # dipilih dari results/retrieval_train.json
+  max_prompt_tokens: 5000  # perkiraan; Groq menolak >7000 token masuk/menit

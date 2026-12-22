@@ -9,9 +9,10 @@ from src.config import CONFIG, ROOT, get_driver
 from src.prompts import build_messages
 from src.retrieval import GraphRetriever
 
-TOKENS_PER_MINUTE = 8000     # batas Groq gratis
+TOKENS_PER_MINUTE = 8000         # batas Groq gratis
+INPUT_TOKENS_PER_MINUTE = 7000   # batas token masuk (dari pesan error 413)
 REQUESTS_PER_MINUTE = 30
-MAX_WAITS = 10               # paling banyak 10 kali menunggu 429 per soal
+MAX_WAITS = 10                   # paling banyak 10 kali menunggu 429 per soal
 
 
 def load_questions(train_index):
@@ -32,6 +33,19 @@ def output_path(mode, hops, train_index):
     if train_index is not None:
         name = f"uji_train_{name}"
     return ROOT / "results/generations" / f"{name}.jsonl"
+
+
+def estimate_tokens(messages):
+    """Perkiraan kasar: sekitar 4 karakter per token."""
+    return sum(len(m["content"]) for m in messages) // 4
+
+
+def fit_to_budget(question, facts, max_tokens):
+    """Buang fakta berperingkat terendah sampai prompt muat."""
+    kept = list(facts)
+    while kept and estimate_tokens(build_messages(question, kept)) > max_tokens:
+        kept.pop()
+    return kept
 
 
 def call_generator(client, messages):
@@ -56,6 +70,7 @@ def main():
     args = parser.parse_args()
     hops = args.hops if args.mode == "graphrag" else None
     max_facts = CONFIG["retrieval"]["max_facts"] if hops else None
+    max_tokens = CONFIG["retrieval"]["max_prompt_tokens"]
 
     path = output_path(args.mode, hops, args.train_index)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -85,10 +100,14 @@ def main():
                     start = time.perf_counter()
                     result = retriever.retrieve(item["question"], hops,
                                                 max_facts)
-                    facts = result["facts"]
+                    facts = fit_to_budget(item["question"], result["facts"],
+                                          max_tokens)
                     record.update(
                         retrieval_seconds=round(time.perf_counter() - start, 2),
                         total_facts=result["total_facts"],
+                        max_prompt_tokens=max_tokens,
+                        facts_dropped_for_tokens=len(result["facts"])
+                        - len(facts),
                         facts_in_prompt=len(facts),
                         skipped=result["skipped"])
                 messages = build_messages(item["question"], facts)
@@ -111,13 +130,17 @@ def main():
                 # disimpan segera supaya proses yang terputus bisa dilanjutkan
                 out.write(json.dumps(record, ensure_ascii=False) + "\n")
                 out.flush()
+                dropped = record.get("facts_dropped_for_tokens")
                 print(f"{item['question_id']}: {record['answer']!r} "
                       f"(masuk {usage.prompt_tokens}, keluar "
-                      f"{usage.completion_tokens}, {choice.finish_reason})")
+                      f"{usage.completion_tokens}, {choice.finish_reason}"
+                      + (f", fakta dibuang {dropped}" if dropped else "") + ")")
 
                 if number < len(todo):
                     pause = max(60 / REQUESTS_PER_MINUTE,
-                                60 * usage.total_tokens / TOKENS_PER_MINUTE)
+                                60 * usage.total_tokens / TOKENS_PER_MINUTE,
+                                60 * usage.prompt_tokens
+                                / INPUT_TOKENS_PER_MINUTE)
                     print(f"  jeda {pause:.0f} detik")
                     time.sleep(pause)
     finally:
