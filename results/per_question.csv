@@ -1,0 +1,21 @@
+﻿question_id,type,config,question,gold_answers,answer,em,f1,hit_at_1,judge_verdict,accuracy,prompt_tokens,completion_tokens,facts_in_prompt,total_facts,judge_prompt_tokens,judge_output_tokens
+val-7668,1-hop,norag,What is the Munzinger IBA for Meg Ryan?,00000020926,09/10/1958,0,0.0,0,incorrect,0,296,11,,,172,34
+val-1472,1-hop,norag,What is the duration of Water for Elephants?,120 minute,145 minute,0,0.5,0,incorrect,0,294,5,,,159,34
+val-344,1-hop,norag,Which person was born in Coral Gables?,Mimi Rogers,,0,0.0,0,incorrect,0,293,1,,,153,26
+val-6345,2-hop,norag,What is the sRGB color hex triplet for the red that is the origin of the name St. Louis Cardinals?,C41E3A,FF0000,0,0.0,0,incorrect,0,307,6,,,173,40
+val-5667,2-hop,norag,What is the ISNI for the higher education institution headquartered in Sacramento?,0000 0001 2169 6543,0000 0004 0415 0545,0,0.25,0,incorrect,0,298,20,,,192,68
+val-5085,2-hop,norag,What is the title of the visual artwork produced by Bryan Burk?,Super 8,The Last Airbender,0,0.0,0,incorrect,0,297,6,,,159,34
+val-2298,3-hop+,norag,"What is the language associated with http://www.goldenglobes.com, the official website of an award that was nominated to Cars 2 (the movie that was released in Indonesia among other places) ?",English,English,1,1.0,1,correct,1,325,2,,,184,37
+val-11141,perbandingan,norag,"Which has fewer seasons, Working Girl whose end time is 1990-08-27 or South Park that derives South Park: Bigger, Longer & Uncut?",Working Girl,Working Girl,1,1.0,1,correct,1,322,3,,,180,37
+val-1845,agregasi,norag,How many big cities whose demonym is Rijselnaar or whose Swedish urban area code is T3452?,2,2,1,1.0,1,correct,1,310,2,,,168,26
+val-10488,kendala,norag,How long is the movie published on 2009-03-06 (the place of publication of this statement is United Kingdom)?,105 minute,105 minute,1,1.0,1,correct,1,314,5,,,179,26
+val-7668,1-hop,graphrag_2hop,What is the Munzinger IBA for Meg Ryan?,00000020926,00000020926,1,1.0,1,correct,1,3289,12,200,13956,173,27
+val-1472,1-hop,graphrag_2hop,What is the duration of Water for Elephants?,120 minute,120 minute,1,1.0,1,correct,1,3451,5,200,15254,159,26
+val-344,1-hop,graphrag_2hop,Which person was born in Coral Gables?,Mimi Rogers,Mimi Rogers,1,1.0,1,correct,1,3893,4,200,12047,152,27
+val-6345,2-hop,graphrag_2hop,What is the sRGB color hex triplet for the red that is the origin of the name St. Louis Cardinals?,C41E3A,C41E3A,1,1.0,1,correct,1,3066,7,200,12760,174,28
+val-5667,2-hop,graphrag_2hop,What is the ISNI for the higher education institution headquartered in Sacramento?,0000 0001 2169 6543,0000 0001 2169 6543,1,1.0,1,correct,1,3363,20,200,13110,192,27
+val-5085,2-hop,graphrag_2hop,What is the title of the visual artwork produced by Bryan Burk?,Super 8,Fringe,0,0.0,0,incorrect,0,3675,3,200,13428,156,31
+val-2298,3-hop+,graphrag_2hop,"What is the language associated with http://www.goldenglobes.com, the official website of an award that was nominated to Cars 2 (the movie that was released in Indonesia among other places) ?",English,English,1,1.0,1,correct,1,4369,2,200,71092,184,37
+val-11141,perbandingan,graphrag_2hop,"Which has fewer seasons, Working Girl whose end time is 1990-08-27 or South Park that derives South Park: Bigger, Longer & Uncut?",Working Girl,Working Girl,1,1.0,1,correct,1,6750,3,179,21999,180,37
+val-1845,agregasi,graphrag_2hop,How many big cities whose demonym is Rijselnaar or whose Swedish urban area code is T3452?,2,0,0,0.0,0,incorrect,0,3091,2,200,3270,168,64
+val-10488,kendala,graphrag_2hop,How long is the movie published on 2009-03-06 (the place of publication of this statement is United Kingdom)?,105 minute,106 minute,0,0.5,0,incorrect,0,6266,5,196,132786,179,34

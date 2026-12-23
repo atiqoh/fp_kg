@@ -1,0 +1,46 @@
+{
+  "configs": {
+    "norag": {
+      "questions": 10,
+      "em": 0.4,
+      "f1": 0.475,
+      "hit_at_1": 0.4,
+      "accuracy": 0.4,
+      "mean_prompt_tokens": 305.6,
+      "mean_completion_tokens": 6.1,
+      "total_tokens": 3117,
+      "judge_tokens": 2081
+    },
+    "graphrag_2hop": {
+      "questions": 10,
+      "em": 0.7,
+      "f1": 0.75,
+      "hit_at_1": 0.7,
+      "accuracy": 0.7,
+      "mean_prompt_tokens": 4121.3,
+      "mean_completion_tokens": 6.3,
+      "total_tokens": 41276,
+      "judge_tokens": 2055
+    }
+  },
+  "judge_agreement": {
+    "items": 20,
+    "agree": 20,
+    "agreement": 1.0,
+    "cohen_kappa": 1.0,
+    "disagreements": []
+  },
+  "indexing_cost": {
+    "load_seconds": 12.07,
+    "index_seconds": 0.93,
+    "llm_tokens": 0,
+    "counts": {
+      "entities": 16960,
+      "concepts": 794,
+      "values": 113894,
+      "relations": 217950,
+      "attributes": 174539,
+      "instances": 17325
+    }
+  }
+}
