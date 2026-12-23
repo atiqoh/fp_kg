@@ -19,8 +19,9 @@ generator_cadangan:
 judge:                # Gemini
   model: gemini-3.1-flash-lite
   temperature: 0
+  max_output_tokens: 200
 
 retrieval:
   hops: 2             # ablasi memakai 1, 2, dan 3
   max_facts: 200      # dipilih dari results/retrieval_train.json
-  max_prompt_tokens: 5000  # perkiraan; Groq menolak >7000 token masuk/menit
+  max_prompt_tokens: 5000  # diatur 5000, perkiraan karena Groq menolak >7000 token masuk/menit
