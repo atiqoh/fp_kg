@@ -9,6 +9,16 @@ val-2298,3-hop+,norag,"What is the language associated with http://www.goldenglo
 val-11141,perbandingan,norag,"Which has fewer seasons, Working Girl whose end time is 1990-08-27 or South Park that derives South Park: Bigger, Longer & Uncut?",Working Girl,Working Girl,1,1.0,1,correct,1,322,3,,,180,37
 val-1845,agregasi,norag,How many big cities whose demonym is Rijselnaar or whose Swedish urban area code is T3452?,2,2,1,1.0,1,correct,1,310,2,,,168,26
 val-10488,kendala,norag,How long is the movie published on 2009-03-06 (the place of publication of this statement is United Kingdom)?,105 minute,105 minute,1,1.0,1,correct,1,314,5,,,179,26
+val-7668,1-hop,graphrag_1hop,What is the Munzinger IBA for Meg Ryan?,00000020926,00000020926,1,1.0,1,,,757,12,31,31,,
+val-1472,1-hop,graphrag_1hop,What is the duration of Water for Elephants?,120 minute,120 minute,1,1.0,1,,,715,5,27,27,,
+val-344,1-hop,graphrag_1hop,Which person was born in Coral Gables?,Mimi Rogers,Mimi Rogers,1,1.0,1,,,585,4,16,16,,
+val-6345,2-hop,graphrag_1hop,What is the sRGB color hex triplet for the red that is the origin of the name St. Louis Cardinals?,C41E3A,#FF0000,0,0.0,0,,,815,7,33,33,,
+val-5667,2-hop,graphrag_1hop,What is the ISNI for the higher education institution headquartered in Sacramento?,0000 0001 2169 6543,43815,0,0.0,0,,,868,6,42,42,,
+val-5085,2-hop,graphrag_1hop,What is the title of the visual artwork produced by Bryan Burk?,Super 8,Super 8,1,1.0,1,,,514,4,14,14,,
+val-2298,3-hop+,graphrag_1hop,"What is the language associated with http://www.goldenglobes.com, the official website of an award that was nominated to Cars 2 (the movie that was released in Indonesia among other places) ?",English,English,1,1.0,1,,,4021,2,200,651,,
+val-11141,perbandingan,graphrag_1hop,"Which has fewer seasons, Working Girl whose end time is 1990-08-27 or South Park that derives South Park: Bigger, Longer & Uncut?",Working Girl,3,0,0.0,0,,,2199,2,128,128,,
+val-1845,agregasi,graphrag_1hop,How many big cities whose demonym is Rijselnaar or whose Swedish urban area code is T3452?,2,1,0,0.0,0,,,1102,2,54,54,,
+val-10488,kendala,graphrag_1hop,How long is the movie published on 2009-03-06 (the place of publication of this statement is United Kingdom)?,105 minute,108 minute,0,0.5,0,,,4693,5,181,3721,,
 val-7668,1-hop,graphrag_2hop,What is the Munzinger IBA for Meg Ryan?,00000020926,00000020926,1,1.0,1,correct,1,3289,12,200,13956,173,27
 val-1472,1-hop,graphrag_2hop,What is the duration of Water for Elephants?,120 minute,120 minute,1,1.0,1,correct,1,3451,5,200,15254,159,26
 val-344,1-hop,graphrag_2hop,Which person was born in Coral Gables?,Mimi Rogers,Mimi Rogers,1,1.0,1,correct,1,3893,4,200,12047,152,27
@@ -19,3 +29,13 @@ val-2298,3-hop+,graphrag_2hop,"What is the language associated with http://www.g
 val-11141,perbandingan,graphrag_2hop,"Which has fewer seasons, Working Girl whose end time is 1990-08-27 or South Park that derives South Park: Bigger, Longer & Uncut?",Working Girl,Working Girl,1,1.0,1,correct,1,6750,3,179,21999,180,37
 val-1845,agregasi,graphrag_2hop,How many big cities whose demonym is Rijselnaar or whose Swedish urban area code is T3452?,2,0,0,0.0,0,incorrect,0,3091,2,200,3270,168,64
 val-10488,kendala,graphrag_2hop,How long is the movie published on 2009-03-06 (the place of publication of this statement is United Kingdom)?,105 minute,106 minute,0,0.5,0,incorrect,0,6266,5,196,132786,179,34
+val-7668,1-hop,graphrag_3hop,What is the Munzinger IBA for Meg Ryan?,00000020926,00000020926,1,1.0,1,,,5014,12,200,291478,,
+val-1472,1-hop,graphrag_3hop,What is the duration of Water for Elephants?,120 minute,120 minute,1,1.0,1,,,2822,5,200,291506,,
+val-344,1-hop,graphrag_3hop,Which person was born in Coral Gables?,Mimi Rogers,Barack Obama,0,0.0,0,,,3897,4,200,285091,,
+val-6345,2-hop,graphrag_3hop,What is the sRGB color hex triplet for the red that is the origin of the name St. Louis Cardinals?,C41E3A,990000,0,0.0,0,,,3281,7,200,284401,,
+val-5667,2-hop,graphrag_3hop,What is the ISNI for the higher education institution headquartered in Sacramento?,0000 0001 2169 6543,118760,0,0.0,0,,,3744,7,200,292397,,
+val-5085,2-hop,graphrag_3hop,What is the title of the visual artwork produced by Bryan Burk?,Super 8,Star Trek,0,0.0,0,,,4659,3,200,291620,,
+val-2298,3-hop+,graphrag_3hop,"What is the language associated with http://www.goldenglobes.com, the official website of an award that was nominated to Cars 2 (the movie that was released in Indonesia among other places) ?",English,English,1,1.0,1,,,5004,2,159,384018,,
+val-11141,perbandingan,graphrag_3hop,"Which has fewer seasons, Working Girl whose end time is 1990-08-27 or South Park that derives South Park: Bigger, Longer & Uncut?",Working Girl,Working Girl,1,1.0,1,,,6600,3,182,295850,,
+val-1845,agregasi,graphrag_3hop,How many big cities whose demonym is Rijselnaar or whose Swedish urban area code is T3452?,2,1,0,0.0,0,,,3374,2,200,116960,,
+val-10488,kendala,graphrag_3hop,How long is the movie published on 2009-03-06 (the place of publication of this statement is United Kingdom)?,105 minute,112 minute,0,0.5,0,,,6099,5,150,391630,,

@@ -11,6 +11,17 @@
       "total_tokens": 3117,
       "judge_tokens": 2081
     },
+    "graphrag_1hop": {
+      "questions": 10,
+      "em": 0.5,
+      "f1": 0.55,
+      "hit_at_1": 0.5,
+      "accuracy": null,
+      "mean_prompt_tokens": 1626.9,
+      "mean_completion_tokens": 4.9,
+      "total_tokens": 16318,
+      "judge_tokens": 0
+    },
     "graphrag_2hop": {
       "questions": 10,
       "em": 0.7,
@@ -21,6 +32,17 @@
       "mean_completion_tokens": 6.3,
       "total_tokens": 41276,
       "judge_tokens": 2055
+    },
+    "graphrag_3hop": {
+      "questions": 10,
+      "em": 0.4,
+      "f1": 0.45,
+      "hit_at_1": 0.4,
+      "accuracy": null,
+      "mean_prompt_tokens": 4449.4,
+      "mean_completion_tokens": 5,
+      "total_tokens": 44544,
+      "judge_tokens": 0
     }
   },
   "judge_agreement": {
