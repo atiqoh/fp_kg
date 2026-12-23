@@ -1,0 +1,66 @@
+Nama fungsi di train.json:
+  Find                      128457
+  FilterConcept             59963
+  Relate                    50257
+  FindAll                   30266
+  FilterStr                 25305
+  And                       25302
+  QueryAttr                 22265
+  QueryRelation             13876
+  SelectBetween             13247
+  What                      11174
+  Count                     10946
+  QueryAttrQualifier        9661
+  FilterNum                 9332
+  QueryRelationQualifier    8110
+  VerifyStr                 5628
+  SelectAmong               4288
+  FilterYear                4144
+  VerifyYear                3852
+  Or                        3812
+  FilterDate                3637
+  QFilterStr                2401
+  VerifyNum                 1992
+  QFilterYear               1312
+  QueryAttrUnderCondition   809
+  QFilterNum                583
+  QFilterDate               506
+  VerifyDate                181
+
+Jumlah soal per tipe di val.json:
+  lainnya       6653
+  perbandingan  1604
+  agregasi      1318
+  kendala       1272
+  1-hop         492
+  2-hop         284
+  3-hop+        174
+
+Jumlah hop semua soal di val.json:
+  0 hop: 3405
+  1 hop: 6022
+  2 hop: 2101
+  3 hop: 269
+
+Contoh dari train.json:
+  [lainnya] Which town has a TOID of 4000000074573917 and has an OS grid reference of SP8778?
+     jawaban: Kettering
+     langkah: FindAll -> FilterStr -> FilterConcept -> FindAll -> FilterStr -> FilterConcept -> And -> What
+  [perbandingan] Which area has higher elevation (above sea level), Baghdad or Jerusalem (the one whose population is 75200)?
+     jawaban: Jerusalem
+     langkah: Find -> Find -> FilterNum -> SelectBetween
+  [agregasi] How many towns' postal code is VLT and area is less than 530 square miles?
+     jawaban: 0
+     langkah: FindAll -> FilterStr -> FilterConcept -> FindAll -> FilterNum -> FilterConcept -> And -> Count
+  [1-hop] What is the edition number of the 63rd Golden Globe Awards?
+     jawaban: 63
+     langkah: Find -> QueryAttr
+  [kendala] Among the feature films with a publication date after 2003, which one has the smallest duration?
+     jawaban: Wallace & Gromit: The Curse of the Were-Rabbit
+     langkah: FindAll -> FilterYear -> FilterConcept -> SelectAmong
+  [2-hop] What is the Deutsche Synchronkartei actor-ID for the person who wrote the screenplay for The Birdcage?
+     jawaban: 13562
+     langkah: Find -> Relate -> FilterConcept -> QueryAttr
+  [3-hop+] What is the beginning date of the MTV Video Music Award that is won by Chris Brown (who has the Jive Records label)?
+     jawaban: 1984
+     langkah: Find -> Relate -> Find -> And -> Relate -> FilterConcept -> QueryAttr

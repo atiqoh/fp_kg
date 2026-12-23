@@ -1,0 +1,12 @@
+Baris di kb.json:
+  entitas       backward 192639
+  entitas       forward  192639
+  konsep        backward 5651
+  konsep        forward  24405
+  total: 415334 (makalah: 415334)
+
+Fakta tercatat di kedua arah : 187962
+Fakta unik dengan qualifier  : 217950
+Fakta unik tanpa qualifier   : 207851
+REL di Neo4j                 : 217950
+Hasil: SAMA
